@@ -36,8 +36,9 @@
 ### (っಠ‿ಠ)っ The Royal Spoils of War
 *Every green square represents a coconut banged together to simulate grand progress.*
 
-![Mark's Stats](https://github-readme-stats.vercel.app/api?username=MarkOpalski&show_icons=true&theme=radical)
-![Mark's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MarkOpalski&layout=compact&theme=radical)
+![Commits](https://img.shields.io/github/commit-activity/m/MarkOpalski/prompt-playground?label=commits%20this%20month&style=flat-square&color=blueviolet)
+![Repos](https://img.shields.io/badge/public%20repos-many%20(some%20work)-blue?style=flat-square)
+![Profile views](https://komarev.com/ghpvc/?username=MarkOpalski&style=flat-square&color=red&label=knights+who+have+viewed+this+page)
 
 ---
 
