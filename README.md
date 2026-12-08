@@ -1,4 +1,11 @@
-# (╬▔皿▔)凸 Ni! 
+# Mark Opalski
+
+Human Factors Engineer. I design and evaluate complex systems and the services around them, based on what people do, not what we assumed they'd do. My work spans defense training, financial and research platforms, insurance services and digital publishing.
+
+---
+
+
+## (╬▔皿▔)凸 Ni! 
 
 > We demand a shrubbery!
 > 
